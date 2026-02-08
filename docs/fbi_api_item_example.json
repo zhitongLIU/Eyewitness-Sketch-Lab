@@ -1,0 +1,80 @@
+{
+"possible_states": null,
+"warning_message": null,
+"field_offices": [
+"louisville"
+],
+"details": null,
+"locations": null,
+"age_range": null,
+"path": "/wanted/cei/terry-matthews",
+"occupations": null,
+"eyes_raw": "Brown",
+"scars_and_marks": "Matthews has tattoos on his left and right forearms, his right wrist, and his right arm.",
+"weight": "201 pounds",
+"poster_classification": "default",
+"possible_countries": null,
+"eyes": "brown",
+"files": [
+{
+"url": "https://www.fbi.gov/wanted/cei/terry-matthews/download.pdf",
+"name": "English"
+}
+],
+"modified": "2025-07-02T14:33:15+00:00",
+"age_min": null,
+"caution": "<p>Terry Matthews is wanted for his alleged involvement in a drug trafficking organization that was responsible for methamphetamine and fentanyl trafficking offenses, firearms offenses, and money laundering. On May 6, 2025, a federal arrest warrant was issued for Matthews in the United States District Court, Western District of Kentucky, Louisville, Kentucky, after he was charged with Conspiracy to Possess with Intent to Distribute 400 Grams or More of Fentanyl; Distribution of 400 Grams or More of a Fentanyl Mixture; Distribution of 40 Grams or More of a Fentanyl Mixture; Distribution of Fentanyl; Possession of a Firearm in Furtherance of a Drug Trafficking Crime; Firearms Trafficking; Possession of a Firearm by a Prohibited Person; and Distribution of a Controlled Substance.</p>\r\n<p> </p>",
+"description": "Conspiracy to Possess with Intent to Distribute 400 Grams or More of Fentanyl (One Count); Distribution of 400 Grams or More of a Fentanyl Mixture (One Count); Distribution of 40 Grams or More of a Fentanyl Mixture (Three Counts); Distribution of Fentanyl (Two Counts); Possession of a Firearm in Furtherance of a Drug Trafficking Crime (One Count); Firearms Trafficking (One Count); Possession of a Firearm by a Prohibited Person (One Count); Distribution of a Controlled Substance (One Count)",
+"person_classification": "Main",
+"hair": "brown",
+"reward_max": 0,
+"title": "TERRY MATTHEWS",
+"coordinates": [],
+"place_of_birth": null,
+"languages": null,
+"race_raw": "Black",
+"reward_min": 0,
+"complexion": null,
+"aliases": null,
+"url": "https://www.fbi.gov/wanted/cei/terry-matthews",
+"ncic": null,
+"height_min": 73,
+"race": "black",
+"publication": "2025-07-02T08:03:00",
+"weight_max": 201,
+"subjects": [
+"Criminal Enterprise Investigations"
+],
+"images": [
+{
+"large": "https://www.fbi.gov/wanted/cei/terry-matthews/@@images/image/large",
+"caption": null,
+"original": "https://www.fbi.gov/wanted/cei/terry-matthews/@@images/image",
+"thumb": "https://www.fbi.gov/wanted/cei/terry-matthews/@@images/image/thumb"
+},
+{
+"large": "https://www.fbi.gov/wanted/cei/terry-matthews/matthews.jpg/@@images/image/large",
+"caption": "",
+"original": "https://www.fbi.gov/wanted/cei/terry-matthews/matthews.jpg",
+"thumb": "https://www.fbi.gov/wanted/cei/terry-matthews/matthews.jpg/@@images/image/thumb"
+}
+],
+"suspects": null,
+"remarks": null,
+"reward_text": null,
+"nationality": null,
+"legat_names": null,
+"dates_of_birth_used": [
+"September 25, 1980"
+],
+"status": "na",
+"build": null,
+"weight_min": 201,
+"hair_raw": "Brown",
+"uid": "de4766a45bf4435bb3303b6da7d1febb",
+"sex": "Male",
+"height_max": 73,
+"additional_information": null,
+"age_max": null,
+"pathId": "https://api.fbi.gov/@wanted-person/de4766a45bf4435bb3303b6da7d1febb"
+},

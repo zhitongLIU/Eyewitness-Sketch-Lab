@@ -1,0 +1,7 @@
+{
+  "name": "Eyewitness Sketch Lab",
+  "description": "A high-stakes forensic sketching game where you describe a suspect from memory after a brief glance. Use Gemini AI to generate the sketch and compare it with the real criminal profile.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

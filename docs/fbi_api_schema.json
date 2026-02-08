@@ -1,0 +1,255 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Generated schema for Root",
+  "type": "object",
+  "properties": {
+    "total": {
+      "type": "number"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "possible_states": {},
+          "warning_message": {
+            "type": "string"
+          },
+          "field_offices": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "details": {
+            "type": "string"
+          },
+          "locations": {},
+          "age_range": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "occupations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "eyes_raw": {
+            "type": "string"
+          },
+          "scars_and_marks": {
+            "type": "string"
+          },
+          "weight": {
+            "type": "string"
+          },
+          "poster_classification": {
+            "type": "string"
+          },
+          "possible_countries": {},
+          "eyes": {
+            "type": "string"
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "url",
+                "name"
+              ]
+            }
+          },
+          "modified": {
+            "type": "string"
+          },
+          "age_min": {
+            "type": "number"
+          },
+          "caution": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "person_classification": {
+            "type": "string"
+          },
+          "hair": {
+            "type": "string"
+          },
+          "reward_max": {
+            "type": "number"
+          },
+          "title": {
+            "type": "string"
+          },
+          "coordinates": {
+            "type": "array",
+            "items": {}
+          },
+          "place_of_birth": {
+            "type": "string"
+          },
+          "languages": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "race_raw": {
+            "type": "string"
+          },
+          "reward_min": {
+            "type": "number"
+          },
+          "complexion": {},
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "url": {
+            "type": "string"
+          },
+          "ncic": {
+            "type": "string"
+          },
+          "height_min": {
+            "type": "number"
+          },
+          "race": {
+            "type": "string"
+          },
+          "publication": {
+            "type": "string"
+          },
+          "weight_max": {
+            "type": "number"
+          },
+          "subjects": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "large": {
+                  "type": "string"
+                },
+                "caption": {
+                  "type": "string"
+                },
+                "original": {
+                  "type": "string"
+                },
+                "thumb": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "large",
+                "original",
+                "thumb"
+              ]
+            }
+          },
+          "suspects": {},
+          "remarks": {
+            "type": "string"
+          },
+          "reward_text": {
+            "type": "string"
+          },
+          "nationality": {
+            "type": "string"
+          },
+          "legat_names": {},
+          "dates_of_birth_used": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "status": {
+            "type": "string"
+          },
+          "build": {},
+          "weight_min": {
+            "type": "number"
+          },
+          "hair_raw": {
+            "type": "string"
+          },
+          "uid": {
+            "type": "string"
+          },
+          "sex": {
+            "type": "string"
+          },
+          "height_max": {
+            "type": "number"
+          },
+          "additional_information": {},
+          "age_max": {
+            "type": "number"
+          },
+          "pathId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "possible_states",
+          "locations",
+          "path",
+          "poster_classification",
+          "possible_countries",
+          "files",
+          "modified",
+          "description",
+          "person_classification",
+          "reward_max",
+          "title",
+          "coordinates",
+          "reward_min",
+          "complexion",
+          "url",
+          "publication",
+          "subjects",
+          "images",
+          "suspects",
+          "legat_names",
+          "status",
+          "build",
+          "uid",
+          "additional_information",
+          "pathId"
+        ]
+      }
+    },
+    "page": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "total",
+    "items",
+    "page"
+  ]
+}
